@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+
+# PyTorch
+*.pt
+*.pth
+*.ckpt
+
+# HuggingFace
+.cache/
+huggingface/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Training outputs (keep models directory structure but ignore large files)
+models/*/pytorch_model.bin
+models/*/model.safetensors
+models/*/tf_model.h5
+
+# Docker
+.dockerignore
+
+# Environment
+.env
+.env.local
+
+# Temporary files
+tmp/
+temp/
