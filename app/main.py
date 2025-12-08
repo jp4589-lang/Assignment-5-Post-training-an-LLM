@@ -364,8 +364,9 @@ def generate_with_gpt2(request: QuestionRequest):
     Uses Module 9 fine-tuned model from HW1.
     """
     try:
-        # Load Module 9 fine-tuned model (try relative path, then absolute as fallback)
+        # Load Module 9 fine-tuned model (Docker mount, relative, or absolute)
         module9_paths = [
+            Path("/app/hw1_models/gpt2_qa/best_model"),  # Docker volume mount
             Path("../HW1/models/gpt2_qa/best_model"),  # Relative from HW5
             Path("/Users/william/sps_genai/HW1/models/gpt2_qa/best_model"),  # Absolute (local dev)
         ]

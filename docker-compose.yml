@@ -7,6 +7,7 @@ services:
       - "8000:8000"
     volumes:
       - ./models:/app/models
+      - ../HW1/models:/app/hw1_models
       - huggingface-cache:/app/.cache/huggingface
     environment:
       - PYTHONUNBUFFERED=1
